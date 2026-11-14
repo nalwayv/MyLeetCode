@@ -633,6 +633,7 @@
 - 3318\. Find X-Sum of All K-Long Subarrays I
 - 3345\. Smallest Divisible Digit Product I
 - 3349\. Adjacent Increasing Subarrays Detection I
+- 3364\. Minimum Positive Sum Subarray
 - 3375\. Minimum Operations to Make Array Values Equal to K
 - 3379\. Transformed Array
 - 3446\. Sort Matrix by Diagonals
