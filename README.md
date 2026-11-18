@@ -420,6 +420,7 @@
 - 1510\. Stone Game IV
 - 1512\. Number of Good Pairs
 - 1518\. Water Bottles
+- 1524\. Number of Sub-arrays With Odd Sum
 - 1541\. Minimum Insertions to Balance a Parentheses String
 - 1550\. Three Consecutive Odds
 - 1552\. Magnetic Force Between Two Balls
@@ -523,6 +524,7 @@
 - 2235\. Add Two Integers
 - 2236\. Root Equals Sum of Children
 - 2241\. Design an ATM Machine
+- 2243\. Calculate Digit Sum of a String
 - 2257\. Count Unguarded Cells in the Grid
 - 2264\. Largest 3-Same-Digit Number in String
 - 2265\. Count Nodes Equal to Average of Subtree
