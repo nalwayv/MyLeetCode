@@ -567,6 +567,7 @@
 - 2545\. Sort the Students by Their Kth Score
 - 2553\. Separate the Digits in an Array
 - 2559\. Count Vowel Strings in Ranges
+- 2567\. Minimum Score by Changing Two Elements
 - 2570\. Merge Two 2D Arrays by Summing Values
 - 2574\. Left and Right Sum Differences
 - 2579\. Count Total Number of Colored Cells
