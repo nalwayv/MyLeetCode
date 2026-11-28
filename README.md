@@ -506,6 +506,7 @@
 - 2095\. Delete the Middle Node of a Linked List
 - 2109\. Adding Spaces to a String
 - 2114\. Maximum Number of Words Found in Sentences
+- 2124\. Check if All A's Appears Before All B's
 - 2126\. Destroying Asteroids
 - 2130\. Maximum Twin Sum of a Linked List
 - 2138\. Divide a String Into Groups of Size k
@@ -634,11 +635,14 @@
 - 3314\. Construct the Minimum Bitwise Array I
 - 3315\. Construct the Minimum Bitwise Array II
 - 3318\. Find X-Sum of All K-Long Subarrays I
+- 3331\. Find Subtree Sizes After Changes
 - 3345\. Smallest Divisible Digit Product I
 - 3349\. Adjacent Increasing Subarrays Detection I
+- 3360\. Stone Removal Game
 - 3364\. Minimum Positive Sum Subarray
 - 3375\. Minimum Operations to Make Array Values Equal to K
 - 3379\. Transformed Array
+- 3411\. Maximum Subarray With Equal Products
 - 3446\. Sort Matrix by Diagonals
 - 3461\. Check If Digits Are Equal in String After Operations I
 - 3471\. Find the Largest Almost Missing Integer
