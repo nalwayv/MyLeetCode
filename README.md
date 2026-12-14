@@ -466,6 +466,7 @@
 - 1828\. Queries on Number of Points Inside a Circle
 - 1829\. Maximum XOR for Each Query
 - 1833\. Maximum Ice Cream Bars
+- 1844\. Replace All Digits with Characters
 - 1845\. Seat Reservation Manager
 - 1846\. Maximum Element After Decreasing and Rearranging
 - 1848\. Minimum Distance to the Target Element
@@ -662,6 +663,7 @@
 - 3550\. Smallest Index With Digit Sum Equal to Index
 - 3551\. Minimum Swaps to Sort by Digit Sum
 - 3558\. Number of Ways to Assign Edge Weights I
+- 3561\. Resulting String After Adjacent Removals
 - 3568\. Minimum Moves to Clean the Classroom
 - 3612\. Process String with Special Operations I
 - 3619\. Count Islands With Total Value Divisible by K
@@ -696,6 +698,7 @@
 - 3871\. Count Commas in Range II
 - 3875\. Construct Uniform Parity Array I
 - 3876\. Construct Uniform Parity Array II
+- 3884\. First Matching Character From Both Ends
 - 3895\. Count Digit Appearances
 - 3903\. Smallest Stable Index I
 - 3904\. Smallest Stable Index II

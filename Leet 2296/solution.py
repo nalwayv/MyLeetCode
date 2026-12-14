@@ -2,7 +2,7 @@ class TextEditor:
     def __init__(self):
         self.left: list[str] = []
         self.right: list[str] = []
-        
+
     def addText(self, text: str) -> None:
         """Appends text to where the cursor is. The cursor ends to the right of text
         """
@@ -19,7 +19,7 @@ class TextEditor:
             removed += 1
 
         return removed
-    
+
     def cursorLeft(self, k: int) -> str:
         """Moves the cursor to the left k times
         """
@@ -29,7 +29,7 @@ class TextEditor:
 
         length: int = min(10, len(self.left))
         return "".join(self.left[-length:])
-    
+
     def cursorRight(self, k: int) -> str:
         """ Moves the cursor to the right k times
         """
@@ -39,7 +39,7 @@ class TextEditor:
 
         length: int = min(10, len(self.left))
         return "".join(self.left[-length:])
-    
+
 
 def main() -> None:
     print("2296. Design a Text Editor")
@@ -47,15 +47,14 @@ def main() -> None:
     txt = TextEditor()
 
     txt.addText("leetcode")
-    print(txt.deleteText(4))
+    print("del", txt.deleteText(4))
     txt.addText("practice")
-    print(txt.cursorRight(3))
-    print(txt.cursorLeft(8))
-    print(txt.deleteText(10))
-    print(txt.cursorLeft(2))
-    print(txt.cursorRight(6))
+    print("text", txt.cursorRight(3))
+    print("text", txt.cursorLeft(8))
+    print("del", txt.deleteText(10))
+    print("text", txt.cursorLeft(2))
+    print("text", txt.cursorRight(6))
 
 
 if __name__ == "__main__":
     main()
-
