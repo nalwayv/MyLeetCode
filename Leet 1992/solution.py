@@ -9,7 +9,7 @@ def findFarmland(land: list[list[int]]) -> list[tuple[int, int, int, int]]:
             if land[r][c] != 1:
                 continue
 
-            # expland out as far as possible
+            # expand out as far as possible
             end_row: int = r
             while end_row + 1 < rows and land[end_row + 1][c] == 1:
                 end_row += 1
