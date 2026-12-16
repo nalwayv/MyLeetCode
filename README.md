@@ -489,6 +489,7 @@
 - 1971\. Find if Path Exists in Graph
 - 1979\. Find Greatest Common Divisor of Array
 - 1975\. Maximum Matrix Sum
+- 1992\. Find All Groups of Farmland
 - 2011\. Final Value of Variable After Performing Operations
 - 2013\. Detect Squares
 - 2044\. Count Number of Maximum Bitwise-OR Subsets
@@ -535,6 +536,7 @@
 - 2280\. Minimum Lines to Represent a Line Chart
 - 2283\. Check if Number Has Equal Digit Count and Digit Value
 - 2294\. Partition Array Such That Maximum Difference Is K
+- 2295\. Replace Elements in an Array
 - 2296\. Design a Text Editor
 - 2300\. Successful Pairs of Spells and Potions
 - 2326\. Spiral Matrix IV
