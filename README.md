@@ -485,6 +485,7 @@
 - 1941\. Check if All Characters Have Equal Number of Occurrences
 - 1945\. Sum of Digits of String After Convert
 - 1957\. Delete Characters to Make Fancy String
+- 1961\. Check If String Is a Prefix of Array
 - 1967\. Number of Strings That Appear as Substrings in Word
 - 1971\. Find if Path Exists in Graph
 - 1979\. Find Greatest Common Divisor of Array
@@ -492,11 +493,11 @@
 - 1992\. Find All Groups of Farmland
 - 2011\. Final Value of Variable After Performing Operations
 - 2013\. Detect Squares
-- 2044\. Count Number of Maximum Bitwise-OR Subsets
 - 2016\. Maximum Difference Between Increasing Elements
 - 2022\. Convert 1D Array Into 2D Array
 - 2029\. Stone Game IX
 - 2043\. Simple Bank System
+- 2044\. Count Number of Maximum Bitwise-OR Subsets
 - 2048\. Next Greater Numerically Balanced Number
 - 2053\. Kth Distinct String in an Array
 - 2058\. Find the Minimum and Maximum Number of Nodes Between Critical Points
@@ -506,6 +507,7 @@
 - 2089\. Find Target Indices After Sorting Array
 - 2091\. Removing Minimum and Maximum From Array
 - 2095\. Delete the Middle Node of a Linked List
+- 2104\. Sum of Subarray Ranges
 - 2109\. Adding Spaces to a String
 - 2114\. Maximum Number of Words Found in Sentences
 - 2124\. Check if All A's Appears Before All B's
@@ -685,6 +687,7 @@
 - 3723\. Maximize Sum of Squares of Digits
 - 3727\. Maximum Alternating Sum of Squares
 - 3731\. Find Missing Elements
+- 3732\. Maximum Product of Three Elements After One Replacement
 - 3736\. Minimum Moves to Equal Array Elements III
 - 3737\. Count Subarrays With Majority Element I
 - 3741\. Minimum Distance Between Three Equal Elements II
@@ -707,3 +710,4 @@
 - 3959\. Check Good Integer
 - 3963\. Create Grid With Exactly One Path
 - 3970\. Shortest Path With At Most K Consecutive Identical Characters
+- 4144\. Sum of Subarray Extremum Ratios I
