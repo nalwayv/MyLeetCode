@@ -166,6 +166,7 @@
 - 303\. Range Sum Query - Immutable
 - 304\. Range Sum Query 2D - Immutable
 - 316\. Remove Duplicate Letters
+- 319\. Bulb Switcher
 - 326\. Power of Three
 - 328\. Odd Even Linked List
 - 338\. Counting Bits
@@ -663,6 +664,7 @@
 - 3532\. Path Existence Queries in a Graph I
 - 3536\. Maximum Product of Two Digits
 - 3541\. Find Most Frequent Vowel and Consonant
+- 3545\. Minimum Deletions for At Most K Distinct Characters
 - 3546\. Equal Sum Grid Partition I
 - 3550\. Smallest Index With Digit Sum Equal to Index
 - 3551\. Minimum Swaps to Sort by Digit Sum
@@ -698,16 +700,19 @@
 - 3794\. Reverse String Prefix
 - 3829\. Design Ride Sharing System
 - 3838\. Weighted Word Mapping
+- 3842\. Toggle Light Bulbs
 - 3867\. Sum of GCD of Formed Pairs
 - 3870\. Count Commas in Range
 - 3871\. Count Commas in Range II
 - 3875\. Construct Uniform Parity Array I
 - 3876\. Construct Uniform Parity Array II
 - 3884\. First Matching Character From Both Ends
+- 3894\. Traffic Signal Color
 - 3895\. Count Digit Appearances
 - 3903\. Smallest Stable Index I
 - 3904\. Smallest Stable Index II
 - 3959\. Check Good Integer
 - 3963\. Create Grid With Exactly One Path
+- 3964\. Minimum Lights to Illuminate a Road
 - 3970\. Shortest Path With At Most K Consecutive Identical Characters
 - 4144\. Sum of Subarray Extremum Ratios I
